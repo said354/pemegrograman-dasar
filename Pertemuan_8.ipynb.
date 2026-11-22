@@ -61,9 +61,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "j5kFkjS0nIUT",
-        "outputId": "62a040f1-47eb-492e-c53a-fc257e7be82c"
+        "outputId": "6f07997c-625b-4ae1-a82d-346e5044146c"
       },
-      "execution_count": null,
+      "execution_count": 1,
       "outputs": [
         {
           "output_type": "stream",
@@ -117,9 +117,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "BWYvA_iTnYOs",
-        "outputId": "863fa3fe-94b2-4214-d330-65724de03c39"
+        "outputId": "ce7b1382-0e42-4ebf-abd4-c438cb7e18fc"
       },
-      "execution_count": null,
+      "execution_count": 2,
       "outputs": [
         {
           "output_type": "stream",
@@ -178,9 +178,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "V88nZczsnjpQ",
-        "outputId": "c00d4f31-6154-4f6b-8e97-f21b85f0f0cc"
+        "outputId": "16ed4c2f-63a8-4c03-ea81-24dd10cdfc44"
       },
-      "execution_count": null,
+      "execution_count": 3,
       "outputs": [
         {
           "output_type": "stream",
@@ -233,9 +233,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "YjQXtVhInuUU",
-        "outputId": "2e193f5f-15ad-471a-e80d-68758496c41c"
+        "outputId": "19f4c6d6-e3ec-471c-854e-c40bf952ab64"
       },
-      "execution_count": null,
+      "execution_count": 4,
       "outputs": [
         {
           "output_type": "stream",
@@ -283,9 +283,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "XZ05g5ZHoGQU",
-        "outputId": "ec1fe3d7-838b-49fd-af86-621e2120983b"
+        "outputId": "7846adaf-c6af-4964-dbbf-03616344d98e"
       },
-      "execution_count": null,
+      "execution_count": 5,
       "outputs": [
         {
           "output_type": "stream",
@@ -339,9 +339,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "5DTlq-ploQrE",
-        "outputId": "bdb0a4db-2508-41c6-8139-c06be5b9b963"
+        "outputId": "6a4944af-d722-4afc-ee42-e9389fb331e9"
       },
-      "execution_count": null,
+      "execution_count": 6,
       "outputs": [
         {
           "output_type": "stream",
@@ -392,9 +392,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "NczXLK7NobpC",
-        "outputId": "9db8404b-fe6f-4b9a-8a79-a0eb2c45128b"
+        "outputId": "0c3c9a17-3bc6-413b-a614-3670b81c005d"
       },
-      "execution_count": null,
+      "execution_count": 7,
       "outputs": [
         {
           "output_type": "stream",
@@ -455,9 +455,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "O7Mzylyyoh8z",
-        "outputId": "aac9f910-435d-4407-9a75-1295f996466c"
+        "outputId": "2acc3c56-27b0-4022-ebad-99a9526e6a3c"
       },
-      "execution_count": null,
+      "execution_count": 8,
       "outputs": [
         {
           "output_type": "stream",
@@ -520,9 +520,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "kACyXltSoti3",
-        "outputId": "c2120d54-a030-4766-86a0-2bb6aaa8557f"
+        "outputId": "0bbced56-39a9-4371-86d1-4930def469c1"
       },
-      "execution_count": null,
+      "execution_count": 9,
       "outputs": [
         {
           "output_type": "stream",
@@ -586,9 +586,9 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "TEXQJsvAo3Dw",
-        "outputId": "81de21f9-4934-4379-ceb0-ec9c71d440d8"
+        "outputId": "45977037-8297-41c8-dbab-d82d6ba0ffbe"
       },
-      "execution_count": null,
+      "execution_count": 10,
       "outputs": [
         {
           "output_type": "stream",
@@ -685,7 +685,7 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "TBdEkkfXut4p",
-        "outputId": "48c0890e-f14c-4fdf-c741-17b860b4fecb"
+        "outputId": "313f0482-f698-4ebe-8cb3-099176f392b9"
       },
       "execution_count": null,
       "outputs": [
@@ -704,26 +704,7 @@
             "Tiga hari terendah:\n",
             "  1. hari 17: 3,592 MWh\n",
             "  2. hari 14: 5,533 MWh\n",
-            "  3. hari 8: 5,552 MWh\n",
-            "\n",
-            "Masukkan target energi harian (MWh): 5800\n",
-            "Hari di bawah target 5,800 MWh: 10 dari 30 hari\n",
-            "\n",
-            "Batas 97% rata-rata bulanan: 5,671.4 MWh\n",
-            "  Hari 17 (hari 11–17): rata-rata 7 hari 5,577.1 MWh\n",
-            "  Hari 18 (hari 12–18): rata-rata 7 hari 5,571.7 MWh\n",
-            "  Hari 19 (hari 13–19): rata-rata 7 hari 5,573.3 MWh\n",
-            "  Hari 20 (hari 14–20): rata-rata 7 hari 5,577.9 MWh\n",
-            "  Hari 21 (hari 15–21): rata-rata 7 hari 5,582.4 MWh\n",
-            "  Hari 22 (hari 16–22): rata-rata 7 hari 5,583.1 MWh\n",
-            "  Hari 23 (hari 17–23): rata-rata 7 hari 5,584.0 MWh\n",
-            "\n",
-            "Total energi per minggu:\n",
-            "  Minggu 1 (hari 1–7): 41,562 MWh\n",
-            "  Minggu 2 (hari 8–14): 41,520 MWh\n",
-            "  Minggu 3 (hari 15–21): 39,077 MWh\n",
-            "  Minggu 4 (hari 22–28): 41,608 MWh\n",
-            "  Sisa (hari 29–30): 11,637 MWh\n"
+            "  3. hari 8: 5,552 MWh\n"
           ]
         }
       ]
