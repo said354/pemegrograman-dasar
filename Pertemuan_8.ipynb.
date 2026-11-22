@@ -1,0 +1,732 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "toc_visible": true,
+      "authorship_tag": "ABX9TyOh7e0Uo4C2b3FE6WYgSXp5",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/said354/pemegrograman-dasar/blob/main/Pertemuan_8.ipynb.\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6A\n",
+        "temps = [28, 31, 30, 33, 29]    # suhu (°C) selama 5 hari\n",
+        "\n",
+        "print(\"temps[0] =\", temps[0])   # elemen pertama\n",
+        "print(\"temps[4] =\", temps[4])   # elemen terakhir (panjang list - 1)\n",
+        "print(\"temps[-1] =\", temps[-1]) # indeks negatif: dihitung dari belakang\n",
+        "\n",
+        "# --- prediksi dulu, baru jalankan ---\n",
+        "print(temps[1])                 # elemen pada indeks 1\n",
+        "print(temps[-2])                # elemen kedua dari belakang\n",
+        "print(temps[len(temps) - 1])    # elemen terakhir lewat len(temps) - 1\n",
+        "print(temps[2] + temps[3])      # jumlah elemen indeks 2 dan 3\n",
+        "\n",
+        "# --- bandingkan prediksi dengan hasil ---\n",
+        "prediksi = [31, 33, 29, 63]     # prediksi saya untuk empat baris terakhir\n",
+        "hasil = [temps[1], temps[-2], temps[len(temps) - 1], temps[2] + temps[3]]\n",
+        "\n",
+        "print()\n",
+        "for i in range(len(prediksi)):\n",
+        "    status = \"sesuai\" if prediksi[i] == hasil[i] else \"BERBEDA\"\n",
+        "    print(\"Baris\", i + 1, \"| prediksi:\", prediksi[i], \"| hasil:\", hasil[i], \"|\", status)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "j5kFkjS0nIUT",
+        "outputId": "62a040f1-47eb-492e-c53a-fc257e7be82c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "temps[0] = 28\n",
+            "temps[4] = 29\n",
+            "temps[-1] = 29\n",
+            "31\n",
+            "33\n",
+            "29\n",
+            "63\n",
+            "\n",
+            "Baris 1 | prediksi: 31 | hasil: 31 | sesuai\n",
+            "Baris 2 | prediksi: 33 | hasil: 33 | sesuai\n",
+            "Baris 3 | prediksi: 29 | hasil: 29 | sesuai\n",
+            "Baris 4 | prediksi: 63 | hasil: 63 | sesuai\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6B\n",
+        "nums = [10, 20, 30]\n",
+        "nums.append(40)       # tambah 40 di akhir\n",
+        "nums.insert(1, 15)    # sisipkan 15 di indeks 1, elemen setelahnya bergeser ke kanan\n",
+        "nums.remove(30)       # hapus elemen pertama yang bernilai 30\n",
+        "print(nums)\n",
+        "print(len(nums))\n",
+        "\n",
+        "# --- bandingkan prediksi dengan hasil ---\n",
+        "prediksi_list = [10, 15, 20, 40]    # prediksi saya untuk isi nums\n",
+        "prediksi_len = 4                    # prediksi saya untuk len(nums)\n",
+        "\n",
+        "print()\n",
+        "print(\"Prediksi list   :\", prediksi_list)\n",
+        "print(\"Hasil list      :\", nums)\n",
+        "print(\"List sesuai?    :\", \"sesuai\" if prediksi_list == nums else \"BERBEDA\")\n",
+        "print(\"Prediksi len    :\", prediksi_len)\n",
+        "print(\"Hasil len       :\", len(nums))\n",
+        "print(\"Len sesuai?     :\", \"sesuai\" if prediksi_len == len(nums) else \"BERBEDA\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BWYvA_iTnYOs",
+        "outputId": "863fa3fe-94b2-4214-d330-65724de03c39"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[10, 15, 20, 40]\n",
+            "4\n",
+            "\n",
+            "Prediksi list   : [10, 15, 20, 40]\n",
+            "Hasil list      : [10, 15, 20, 40]\n",
+            "List sesuai?    : sesuai\n",
+            "Prediksi len    : 4\n",
+            "Hasil len       : 4\n",
+            "Len sesuai?     : sesuai\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6C\n",
+        "prices = [12, 15, 9]\n",
+        "\n",
+        "print(\"indeks valid: 0 sampai\", len(prices) - 1)\n",
+        "\n",
+        "# Kode yang salah (dijalankan di dalam try/except)\n",
+        "try:\n",
+        "    print(prices[len(prices)])      # indeks 3 tidak ada!\n",
+        "except IndexError as error:\n",
+        "    print(\"IndexError:\", error)\n",
+        "\n",
+        "# Kode yang benar\n",
+        "print(\"harga terakhir (benar):\", prices[len(prices) - 1])\n",
+        "print(\"atau lebih singkat    :\", prices[-1])\n",
+        "\n",
+        "# --- bandingkan prediksi dengan hasil ---\n",
+        "prediksi = \"IndexError\"\n",
+        "try:\n",
+        "    prices[len(prices)]\n",
+        "    hasil = \"tidak ada error\"\n",
+        "except IndexError:\n",
+        "    hasil = \"IndexError\"\n",
+        "\n",
+        "print()\n",
+        "print(\"Prediksi:\", prediksi)\n",
+        "print(\"Hasil   :\", hasil)\n",
+        "print(\"Sesuai? :\", \"sesuai\" if prediksi == hasil else \"BERBEDA\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "V88nZczsnjpQ",
+        "outputId": "c00d4f31-6154-4f6b-8e97-f21b85f0f0cc"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "indeks valid: 0 sampai 2\n",
+            "IndexError: list index out of range\n",
+            "harga terakhir (benar): 9\n",
+            "atau lebih singkat    : 9\n",
+            "\n",
+            "Prediksi: IndexError\n",
+            "Hasil   : IndexError\n",
+            "Sesuai? : sesuai\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6D\n",
+        "# Suhu bearing turbin (°C), satu nilai per jam\n",
+        "temps = [\n",
+        "    61, 60, 60, 59, 59, 60,   # 00:00–05:00\n",
+        "    63, 66, 69, 71, 72, 73,   # 06:00–11:00\n",
+        "    74, 74, 75, 74, 73, 72,   # 12:00–17:00\n",
+        "    70, 68, 66, 64, 63, 62,   # 18:00–23:00\n",
+        "]\n",
+        "\n",
+        "print(temps[6:12:2])          # indeks 6, 8, 10\n",
+        "print(len(temps[::3]))        # jumlah elemen jika diambil tiap 3 jam\n",
+        "print(temps[-1] - temps[0])   # suhu jam 23:00 dikurangi suhu jam 00:00\n",
+        "print(sorted(temps)[0])       # suhu terendah\n",
+        "\n",
+        "# --- bandingkan prediksi dengan hasil ---\n",
+        "prediksi = [[63, 69, 72], 8, 1, 59]\n",
+        "hasil = [temps[6:12:2], len(temps[::3]), temps[-1] - temps[0], sorted(temps)[0]]\n",
+        "\n",
+        "print()\n",
+        "for i in range(len(prediksi)):\n",
+        "    status = \"sesuai\" if prediksi[i] == hasil[i] else \"BERBEDA\"\n",
+        "    print(\"Baris\", i + 1, \"| prediksi:\", prediksi[i], \"| hasil:\", hasil[i], \"|\", status)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "YjQXtVhInuUU",
+        "outputId": "2e193f5f-15ad-471a-e80d-68758496c41c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[63, 69, 72]\n",
+            "8\n",
+            "1\n",
+            "59\n",
+            "\n",
+            "Baris 1 | prediksi: [63, 69, 72] | hasil: [63, 69, 72] | sesuai\n",
+            "Baris 2 | prediksi: 8 | hasil: 8 | sesuai\n",
+            "Baris 3 | prediksi: 1 | hasil: 1 | sesuai\n",
+            "Baris 4 | prediksi: 59 | hasil: 59 | sesuai\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6E\n",
+        "x = [10, 20, 30]\n",
+        "y = x          # BUKAN salinan: hanya nama kedua untuk list yang sama\n",
+        "z = x[:]       # salinan asli: list baru yang terpisah\n",
+        "y.append(40)   # mengubah list yang dipakai x dan y\n",
+        "z.append(50)   # hanya mengubah z\n",
+        "x.insert(0, 5) # mengubah list yang dipakai x dan y\n",
+        "\n",
+        "print(\"x:\", x)\n",
+        "print(\"y:\", y)\n",
+        "print(\"z:\", z)\n",
+        "\n",
+        "# --- bandingkan prediksi dengan hasil ---\n",
+        "print()\n",
+        "print(\"x dan y list yang sama?\", x is y)\n",
+        "print(\"x dan z list yang sama?\", x is z)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "XZ05g5ZHoGQU",
+        "outputId": "ec1fe3d7-838b-49fd-af86-621e2120983b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "x: [5, 10, 20, 30, 40]\n",
+            "y: [5, 10, 20, 30, 40]\n",
+            "z: [10, 20, 30, 50]\n",
+            "\n",
+            "x dan y list yang sama? True\n",
+            "x dan z list yang sama? False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6F\n",
+        "scores = [80, 65, 90, 75, 70]\n",
+        "\n",
+        "total = 0                    # akumulator: dimulai dari nol\n",
+        "count_pass = 0               # penghitung: akumulator yang menambah 1\n",
+        "for score in scores:\n",
+        "    total = total + score    # tambahkan tiap elemen\n",
+        "    if score >= 75:\n",
+        "        count_pass = count_pass + 1\n",
+        "    print(\"running total:\", total)\n",
+        "\n",
+        "average = total / len(scores)\n",
+        "print(\"Total   :\", total)\n",
+        "print(\"Average :\", average)\n",
+        "print(\"Scores >= 75:\", count_pass, \"of\", len(scores))\n",
+        "\n",
+        "# --- bandingkan prediksi dengan hasil ---\n",
+        "prediksi_total = 380\n",
+        "prediksi_rata = 76.0\n",
+        "prediksi_lulus = 3\n",
+        "\n",
+        "print()\n",
+        "print(\"Total   :\", \"sesuai\" if prediksi_total == total else \"BERBEDA\")\n",
+        "print(\"Rata-rata:\", \"sesuai\" if prediksi_rata == average else \"BERBEDA\")\n",
+        "print(\"Jumlah >= 75:\", \"sesuai\" if prediksi_lulus == count_pass else \"BERBEDA\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5DTlq-ploQrE",
+        "outputId": "bdb0a4db-2508-41c6-8139-c06be5b9b963"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "running total: 80\n",
+            "running total: 145\n",
+            "running total: 235\n",
+            "running total: 310\n",
+            "running total: 380\n",
+            "Total   : 380\n",
+            "Average : 76.0\n",
+            "Scores >= 75: 3 of 5\n",
+            "\n",
+            "Total   : sesuai\n",
+            "Rata-rata: sesuai\n",
+            "Jumlah >= 75: sesuai\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6G\n",
+        "temps = [28, 31, 30, 33, 29, 27, 32]\n",
+        "\n",
+        "# Perubahan harian: mulai dari indeks 1 karena memakai i - 1\n",
+        "for i in range(1, len(temps)):\n",
+        "    change = temps[i] - temps[i - 1]\n",
+        "    print(f\"hari {i + 1}: {temps[i]} °C, perubahan {change:+d}\")\n",
+        "\n",
+        "# Rata-rata bergerak 5 hari: jendela = 5 nilai yang berakhir di indeks i\n",
+        "avg5 = []\n",
+        "for i in range(4, len(temps)):          # mulai dari indeks 4 (sebelumnya 2)\n",
+        "    window = temps[i - 4 : i + 1]       # 5 nilai (sebelumnya i - 2)\n",
+        "    avg5.append(round(sum(window) / 5, 1))   # dibagi 5 (sebelumnya 3)\n",
+        "\n",
+        "print(\"Rata-rata 5 hari:\", avg5)\n",
+        "print(len(temps), \"nilai ->\", len(avg5), \"rata-rata\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "NczXLK7NobpC",
+        "outputId": "9db8404b-fe6f-4b9a-8a79-a0eb2c45128b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "hari 2: 31 °C, perubahan +3\n",
+            "hari 3: 30 °C, perubahan -1\n",
+            "hari 4: 33 °C, perubahan +3\n",
+            "hari 5: 29 °C, perubahan -4\n",
+            "hari 6: 27 °C, perubahan -2\n",
+            "hari 7: 32 °C, perubahan +5\n",
+            "Rata-rata 5 hari: [30.2, 30.0, 30.2]\n",
+            "7 nilai -> 3 rata-rata\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6H\n",
+        "# Data energi harian (MWh), 1–30 November 2026\n",
+        "energy = [\n",
+        "    5576, 6098, 6078, 6095, 6074, 6077, 5564, 5552, 6100, 6083,   # hari 1–10\n",
+        "    6097, 6089, 6066, 5533, 5566, 6097, 3592, 6059, 6100, 6098,   # hari 11–20\n",
+        "    5565, 5571, 6103, 6135, 6065, 6071, 6086, 5577, 5575, 6062,   # hari 21–30\n",
+        "]\n",
+        "run_hours = [24] * 30\n",
+        "run_hours[16] = 18            # hari ke-17 hanya beroperasi 18 jam\n",
+        "DAY_NAMES = [\"Sun\", \"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\", \"Sat\"]\n",
+        "KAPASITAS = 330               # MW\n",
+        "\n",
+        "i = 16                        # hari ke-17 = indeks 16\n",
+        "\n",
+        "# 1) Perubahan dibanding hari sebelumnya\n",
+        "perubahan = (energy[i] - energy[i - 1]) / energy[i - 1] * 100\n",
+        "print(f\"Hari {i + 1}: {energy[i]} MWh, perubahan {perubahan:+.1f}% dibanding hari {i}\")\n",
+        "\n",
+        "# 2) Jam operasi dan hari dalam seminggu\n",
+        "print(\"Jam operasi :\", run_hours[i], \"jam\")\n",
+        "print(\"Hari        :\", DAY_NAMES[i % 7])\n",
+        "\n",
+        "# 3) Daya rata-rata selama beroperasi\n",
+        "daya_rata = energy[i] / run_hours[i]\n",
+        "print(f\"Daya rata-rata: {daya_rata:.1f} MW dari kapasitas {KAPASITAS} MW\")\n",
+        "\n",
+        "# 4) Energi maksimum jika 18 jam berjalan penuh\n",
+        "maks_18 = KAPASITAS * run_hours[i]\n",
+        "print(\"Maksimum 18 jam pada beban penuh:\", maks_18, \"MWh\")\n",
+        "print(\"Selisih yang tidak dijelaskan jam berhenti:\", maks_18 - energy[i], \"MWh\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "O7Mzylyyoh8z",
+        "outputId": "aac9f910-435d-4407-9a75-1295f996466c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hari 17: 3592 MWh, perubahan -41.1% dibanding hari 16\n",
+            "Jam operasi : 18 jam\n",
+            "Hari        : Tue\n",
+            "Daya rata-rata: 199.6 MW dari kapasitas 330 MW\n",
+            "Maksimum 18 jam pada beban penuh: 5940 MWh\n",
+            "Selisih yang tidak dijelaskan jam berhenti: 2348 MWh\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#6I\n",
+        "temps = [29, 31, 28, 33, 30, 34, 27]                     # 7 suhu harian (°C)\n",
+        "DAY_NAMES = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\", \"Sat\", \"Sun\"]   # nama hari, indeks 0 = Senin\n",
+        "\n",
+        "print(\"temps        :\", temps)\n",
+        "\n",
+        "# (1) Slicing\n",
+        "print(\"3 hari awal  :\", temps[:3])      # indeks 0, 1, 2\n",
+        "print(\"2 hari akhir :\", temps[-2:])     # dua elemen terakhir\n",
+        "\n",
+        "# (2) append lalu pop\n",
+        "temps.append(32)                        # tambah satu hari di akhir\n",
+        "print(\"setelah append:\", temps)\n",
+        "removed = temps.pop()                   # keluarkan elemen terakhir\n",
+        "print(\"di-pop        :\", removed)\n",
+        "print(\"setelah pop   :\", temps)\n",
+        "\n",
+        "# (3) sorted: list baru yang terurut, temps tidak berubah\n",
+        "print(\"terurut       :\", sorted(temps))\n",
+        "print(\"temps asli    :\", temps)\n",
+        "\n",
+        "# (4) rata-rata, suhu tertinggi, dan harinya\n",
+        "average = sum(temps) / len(temps)\n",
+        "highest = max(temps)\n",
+        "day_index = temps.index(highest)        # posisi suhu tertinggi = indeks hari\n",
+        "print(\"rata-rata     :\", round(average, 2))\n",
+        "print(\"tertinggi     :\", highest, \"pada hari\", DAY_NAMES[day_index], \"(indeks\", day_index, \")\")\n",
+        "\n",
+        "# (5) suhu di atas rata-rata (filter ke list baru)\n",
+        "above = []\n",
+        "for t in temps:\n",
+        "    if t > average:\n",
+        "        above.append(t)\n",
+        "print(\"di atas rata-rata:\", above)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "kACyXltSoti3",
+        "outputId": "c2120d54-a030-4766-86a0-2bb6aaa8557f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "temps        : [29, 31, 28, 33, 30, 34, 27]\n",
+            "3 hari awal  : [29, 31, 28]\n",
+            "2 hari akhir : [34, 27]\n",
+            "setelah append: [29, 31, 28, 33, 30, 34, 27, 32]\n",
+            "di-pop        : 32\n",
+            "setelah pop   : [29, 31, 28, 33, 30, 34, 27]\n",
+            "terurut       : [27, 28, 29, 30, 31, 33, 34]\n",
+            "temps asli    : [29, 31, 28, 33, 30, 34, 27]\n",
+            "rata-rata     : 30.29\n",
+            "tertinggi     : 34 pada hari Sat (indeks 5 )\n",
+            "di atas rata-rata: [31, 33, 34]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#WARM-UP\n",
+        "scores = [80, 65, 90, 75, 70, 85]\n",
+        "\n",
+        "# (1) Skor pertama dan terakhir (indeks negatif untuk yang terakhir)\n",
+        "print(\"Skor pertama :\", scores[0])\n",
+        "print(\"Skor terakhir:\", scores[-1])\n",
+        "\n",
+        "# (2) Rata-rata\n",
+        "rata_rata = sum(scores) / len(scores)\n",
+        "print(\"Rata-rata    :\", rata_rata)\n",
+        "\n",
+        "# (3) Banyak skor di atas rata-rata\n",
+        "jumlah_atas = 0\n",
+        "for s in scores:\n",
+        "    if s > rata_rata:\n",
+        "        jumlah_atas = jumlah_atas + 1\n",
+        "print(\"Skor di atas rata-rata:\", jumlah_atas, \"dari\", len(scores))\n",
+        "\n",
+        "# (4) Posisi skor terendah sebagai nomor siswa (siswa pertama = 1)\n",
+        "pos_min = 0\n",
+        "for i in range(len(scores)):\n",
+        "    if scores[i] < scores[pos_min]:\n",
+        "        pos_min = i\n",
+        "print(\"Skor terendah:\", scores[pos_min], \"milik siswa nomor\", pos_min + 1)\n",
+        "\n",
+        "# (5) Daftar baru dengan setiap skor ditambah 5\n",
+        "scores_baru = []\n",
+        "for s in scores:\n",
+        "    scores_baru.append(s + 5)\n",
+        "print(\"Skor + 5     :\", scores_baru)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "TEXQJsvAo3Dw",
+        "outputId": "81de21f9-4934-4379-ceb0-ec9c71d440d8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Skor pertama : 80\n",
+            "Skor terakhir: 85\n",
+            "Rata-rata    : 77.5\n",
+            "Skor di atas rata-rata: 3 dari 6\n",
+            "Skor terendah: 65 milik siswa nomor 2\n",
+            "Skor + 5     : [85, 70, 95, 80, 75, 90]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Nama:SAID MUHAMMAD MAULANA HABIBI\n",
+        "#Nim:4232501046\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#Nama:Ivandra\n",
+        "#Nim:4232501043\n",
+        "#Kelas:TRPE Pagi B\n",
+        "\n",
+        "#LAB EXERCISE\n",
+        "energy = [\n",
+        "    5576, 6098, 6078, 6095, 6074, 6077, 5564, 5552, 6100, 6083,   # hari 1–10\n",
+        "    6097, 6089, 6066, 5533, 5566, 6097, 3592, 6059, 6100, 6098,   # hari 11–20\n",
+        "    5565, 5571, 6103, 6135, 6065, 6071, 6086, 5577, 5575, 6062,   # hari 21–30\n",
+        "]\n",
+        "\n",
+        "# 1) Total dan rata-rata energi\n",
+        "total = sum(energy)\n",
+        "rata_rata = total / len(energy)\n",
+        "print(f\"Total energi bulan ini : {total:,} MWh\")\n",
+        "print(f\"Rata-rata energi       : {rata_rata:,.1f} MWh/hari\")\n",
+        "\n",
+        "# 2) Tiga hari tertinggi (cari posisi nilai terbesar, tandai, ulangi)\n",
+        "print(\"\\nTiga hari tertinggi:\")\n",
+        "sisa = energy.copy()                 # salinan, supaya energy asli tidak rusak\n",
+        "for k in range(3):\n",
+        "    pos = 0\n",
+        "    for i in range(len(sisa)):\n",
+        "        if sisa[i] > sisa[pos]:\n",
+        "            pos = i\n",
+        "    print(f\"  {k + 1}. hari {pos + 1}: {energy[pos]:,} MWh\")\n",
+        "    sisa[pos] = -1                   # tandai: sudah diambil\n",
+        "\n",
+        "# 3) Tiga hari terendah\n",
+        "print(\"\\nTiga hari terendah:\")\n",
+        "sisa = energy.copy()\n",
+        "for k in range(3):\n",
+        "    pos = 0\n",
+        "    for i in range(len(sisa)):\n",
+        "        if sisa[i] < sisa[pos]:\n",
+        "            pos = i\n",
+        "    print(f\"  {k + 1}. hari {pos + 1}: {energy[pos]:,} MWh\")\n",
+        "    sisa[pos] = 10**9                # tandai: sudah diambil\n",
+        "\n",
+        "# 4) Jumlah hari di bawah target yang dimasukkan pengguna\n",
+        "target = float(input(\"\\nMasukkan target energi harian (MWh): \"))\n",
+        "di_bawah = 0\n",
+        "for e in energy:\n",
+        "    if e < target:\n",
+        "        di_bawah = di_bawah + 1\n",
+        "print(f\"Hari di bawah target {target:,.0f} MWh: {di_bawah} dari {len(energy)} hari\")\n",
+        "\n",
+        "# 5) Hari ketika rata-rata bergerak 7 hari < 97% dari rata-rata bulanan\n",
+        "batas = 0.97 * rata_rata\n",
+        "print(f\"\\nBatas 97% rata-rata bulanan: {batas:,.1f} MWh\")\n",
+        "ada = False\n",
+        "for i in range(6, len(energy)):\n",
+        "    jendela = energy[i - 6 : i + 1]\n",
+        "    rata_7 = sum(jendela) / 7\n",
+        "    if rata_7 < batas:\n",
+        "        ada = True\n",
+        "        print(f\"  Hari {i + 1} (hari {i - 5}–{i + 1}): rata-rata 7 hari {rata_7:,.1f} MWh\")\n",
+        "if not ada:\n",
+        "    print(\"  Tidak ada.\")\n",
+        "\n",
+        "# 6) Total energi per minggu (minggu 1–4) + hari-hari yang tersisa\n",
+        "print(\"\\nTotal energi per minggu:\")\n",
+        "for minggu in range(4):\n",
+        "    awal = minggu * 7\n",
+        "    akhir = awal + 7\n",
+        "    print(f\"  Minggu {minggu + 1} (hari {awal + 1}–{akhir}): {sum(energy[awal:akhir]):,} MWh\")\n",
+        "sisa_hari = energy[28:]\n",
+        "print(f\"  Sisa (hari 29–{len(energy)}): {sum(sisa_hari):,} MWh\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "TBdEkkfXut4p",
+        "outputId": "48c0890e-f14c-4fdf-c741-17b860b4fecb"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Total energi bulan ini : 175,404 MWh\n",
+            "Rata-rata energi       : 5,846.8 MWh/hari\n",
+            "\n",
+            "Tiga hari tertinggi:\n",
+            "  1. hari 24: 6,135 MWh\n",
+            "  2. hari 23: 6,103 MWh\n",
+            "  3. hari 9: 6,100 MWh\n",
+            "\n",
+            "Tiga hari terendah:\n",
+            "  1. hari 17: 3,592 MWh\n",
+            "  2. hari 14: 5,533 MWh\n",
+            "  3. hari 8: 5,552 MWh\n",
+            "\n",
+            "Masukkan target energi harian (MWh): 5800\n",
+            "Hari di bawah target 5,800 MWh: 10 dari 30 hari\n",
+            "\n",
+            "Batas 97% rata-rata bulanan: 5,671.4 MWh\n",
+            "  Hari 17 (hari 11–17): rata-rata 7 hari 5,577.1 MWh\n",
+            "  Hari 18 (hari 12–18): rata-rata 7 hari 5,571.7 MWh\n",
+            "  Hari 19 (hari 13–19): rata-rata 7 hari 5,573.3 MWh\n",
+            "  Hari 20 (hari 14–20): rata-rata 7 hari 5,577.9 MWh\n",
+            "  Hari 21 (hari 15–21): rata-rata 7 hari 5,582.4 MWh\n",
+            "  Hari 22 (hari 16–22): rata-rata 7 hari 5,583.1 MWh\n",
+            "  Hari 23 (hari 17–23): rata-rata 7 hari 5,584.0 MWh\n",
+            "\n",
+            "Total energi per minggu:\n",
+            "  Minggu 1 (hari 1–7): 41,562 MWh\n",
+            "  Minggu 2 (hari 8–14): 41,520 MWh\n",
+            "  Minggu 3 (hari 15–21): 39,077 MWh\n",
+            "  Minggu 4 (hari 22–28): 41,608 MWh\n",
+            "  Sisa (hari 29–30): 11,637 MWh\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
